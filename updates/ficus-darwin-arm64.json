@@ -1,15 +1,15 @@
 {
-  "currentRelease": "0.5.32",
+  "currentRelease": "0.5.33",
   "releases": [
     {
-      "version": "0.5.32",
+      "version": "0.5.33",
       "updateTo": {
-        "version": "0.5.32",
-        "name": "0.5.32",
-        "url": "https://github.com/ficushq/ficus-desktop-releases/releases/download/v0.5.32/Ficus-0.5.32-darwin-arm64.zip",
-        "sha256": "6b473bdf58d61492239c7e2df38be38779f2d45258c364e3e7fd86855d6468c8",
-        "size": 264875647,
-        "notes": "## What's new\n\n- **Choose your instance's default voice.** Settings → Voices can set the voice every squad uses unless it picks its own. Saving a voice during onboarding makes it the default, and Ficus tells you how many squads the change affects.\n- **Pick a model for one agent.** A chat's Agent info tab can override an agent's model or tier, with **Switch now** to move a running agent over straight away. The same override is available in the API and CLI.\n- **Squad manager chats open where they belong.** Asking the Assistant for a squad manager's chat opens that squad's Chats tab. Old `/chat` links redirect, and agents without a squad get a stable `/assistant/agents` address.\n- **Smaller fixes.** Switching models during a provider failover no longer mixes up a reply, the Notion CLI is updated, and the app's developer tooling moves to TypeScript 6.\n\nDesktop source: `ff703a82f301b64229e606b435df714b60a70f02`\n\nBundled Core: `5dae4d879e99459ab0d4b22dd611d5e293fc54fe`"
+        "version": "0.5.33",
+        "name": "0.5.33",
+        "url": "https://github.com/ficushq/ficus-desktop-releases/releases/download/v0.5.33/Ficus-0.5.33-darwin-arm64.zip",
+        "sha256": "37cdad40275f4ce0c560a593e3c4a689d373c8d6f063e3d47560d1e7cfac2e15",
+        "size": 265926999,
+        "notes": "## What's new\n\n- **Connect to local Ficus from another device.** On a trusted network, turn on “Let devices on this network connect” in File → Manage Instances. Desktop asks for confirmation before restarting local Ficus, which interrupts running agents.\n- **See progress at a glance.** The work stream detail view brings progress, dependencies and recent activity together. Squad cards show active work, the Feed shows work that settled without your input, and recent changes are easier to spot.\n- **Work stream summaries are on by default.** For busy active work streams, summaries send participant message text to the Lite-tier provider at most once every five minutes per stream. See `lite:stream-summary` in Settings → Spend, or turn summaries off under Settings → Work → Features.\n- **Clearer questions and reviews.** In-app notices show when something new needs you. Questions can mark a recommended option and explain why; review screens show who prepared the work, what approval allows and who can act.\n- **Share inbox attachments.** Add an attachment from the inbox directly to a work stream. Stored inputs identify where they came from.\n- **Open work first in the CLI.** `ficus workstream list` now defaults to open streams. Use `--status done` for completed streams or `--all` to include history. You can also search agent history for tool calls and read snippets with surrounding context.\n- **Faster work lists and safer recovery.** Open-work views no longer fetch the full history. Interrupted tool calls report when their results are unknown, and repeat calls to supported creation tools avoid creating duplicate records.\n- **Smaller fixes.** Activity filters move into a popup, the mobile web keyboard leaves more room for settings, search and the terminal, and Markdown text follows your theme more consistently.\n\nDesktop source: `389d7f4b626b09515ed94f43c95726ea34b6a794`\n\nBundled Core: `1d1553ceaba5defdc6ea5c6fcc6e729ff1a696ab`"
       }
     }
   ]
