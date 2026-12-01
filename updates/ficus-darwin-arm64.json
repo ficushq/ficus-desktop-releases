@@ -1,15 +1,15 @@
 {
-  "currentRelease": "0.5.33",
+  "currentRelease": "0.5.34",
   "releases": [
     {
-      "version": "0.5.33",
+      "version": "0.5.34",
       "updateTo": {
-        "version": "0.5.33",
-        "name": "0.5.33",
-        "url": "https://github.com/ficushq/ficus-desktop-releases/releases/download/v0.5.33/Ficus-0.5.33-darwin-arm64.zip",
-        "sha256": "37cdad40275f4ce0c560a593e3c4a689d373c8d6f063e3d47560d1e7cfac2e15",
-        "size": 265926999,
-        "notes": "## What's new\n\n- **Connect to local Ficus from another device.** On a trusted network, turn on “Let devices on this network connect” in File → Manage Instances. Desktop asks for confirmation before restarting local Ficus, which interrupts running agents.\n- **See progress at a glance.** The work stream detail view brings progress, dependencies and recent activity together. Squad cards show active work, the Feed shows work that settled without your input, and recent changes are easier to spot.\n- **Work stream summaries are on by default.** For busy active work streams, summaries send participant message text to the Lite-tier provider at most once every five minutes per stream. See `lite:stream-summary` in Settings → Spend, or turn summaries off under Settings → Work → Features.\n- **Clearer questions and reviews.** In-app notices show when something new needs you. Questions can mark a recommended option and explain why; review screens show who prepared the work, what approval allows and who can act.\n- **Share inbox attachments.** Add an attachment from the inbox directly to a work stream. Stored inputs identify where they came from.\n- **Open work first in the CLI.** `ficus workstream list` now defaults to open streams. Use `--status done` for completed streams or `--all` to include history. You can also search agent history for tool calls and read snippets with surrounding context.\n- **Faster work lists and safer recovery.** Open-work views no longer fetch the full history. Interrupted tool calls report when their results are unknown, and repeat calls to supported creation tools avoid creating duplicate records.\n- **Smaller fixes.** Activity filters move into a popup, the mobile web keyboard leaves more room for settings, search and the terminal, and Markdown text follows your theme more consistently.\n\nDesktop source: `389d7f4b626b09515ed94f43c95726ea34b6a794`\n\nBundled Core: `1d1553ceaba5defdc6ea5c6fcc6e729ff1a696ab`"
+        "version": "0.5.34",
+        "name": "0.5.34",
+        "url": "https://github.com/ficushq/ficus-desktop-releases/releases/download/v0.5.34/Ficus-0.5.34-darwin-arm64.zip",
+        "sha256": "93109648edd0126222b53c2e07050cf94775d161f5886575e91f7bb800ea12c7",
+        "size": 266027808,
+        "notes": "## What's new\n\n- **Dismissed Feed updates stay dismissed.** Updates you dismiss in the Feed no longer reappear when a new update arrives.\n- **Local apps explain why they stopped.** A local app now records why it stopped, for example a memory limit or the workspace shutting down. When a workspace is overloaded, Ficus waits before restarting apps and shows the pending restart on the app instead of retrying immediately.\n- **Steadier workspaces under load.** Toolchain readiness checks back off while a workspace is overloaded, and Docker containers left behind after the Docker daemon is killed, for example after running out of memory, are recovered or cleaned up.\n- **Longer diagnostic history.** Machine hosts keep hours of system log history, so problems can still be investigated after the fact.\n- **Model catalog update.** The agent SDK moves to version 1.6.1, which removes a number of older models from its catalog. Agent type model chains now skip models that are no longer available. If an agent's own model override names only a removed model, choose another one in the chat's Agent info tab.\n- **Page through work streams in the CLI.** `ficus workstream list` accepts `--limit` and `--cursor` to page through long lists.\n- **Agent turns finish reliably.** An agent's turn no longer fails at the very end when it records that the agent is idle while a new message arrives at the same moment.\n- **Smaller fixes.** `ficus system logs` explains why it can't connect instead of failing silently, the mobile reachability guide is hidden on cloud-managed servers, the Assistant no longer introduces itself as Ficus to other agents, and stopping a Docker command now ends it reliably.\n\nDesktop source: `d2e091d60c071d071df789fc1ea998cec3e5bd93`\n\nBundled Core: `aea404a71a3da05aeba190a85bf2b6dfe58605fa`"
       }
     }
   ]
