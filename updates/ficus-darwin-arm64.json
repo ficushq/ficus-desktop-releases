@@ -1,15 +1,15 @@
 {
-  "currentRelease": "0.5.34",
+  "currentRelease": "0.5.35",
   "releases": [
     {
-      "version": "0.5.34",
+      "version": "0.5.35",
       "updateTo": {
-        "version": "0.5.34",
-        "name": "0.5.34",
-        "url": "https://github.com/ficushq/ficus-desktop-releases/releases/download/v0.5.34/Ficus-0.5.34-darwin-arm64.zip",
-        "sha256": "93109648edd0126222b53c2e07050cf94775d161f5886575e91f7bb800ea12c7",
-        "size": 266027808,
-        "notes": "## What's new\n\n- **Dismissed Feed updates stay dismissed.** Updates you dismiss in the Feed no longer reappear when a new update arrives.\n- **Local apps explain why they stopped.** A local app now records why it stopped, for example a memory limit or the workspace shutting down. When a workspace is overloaded, Ficus waits before restarting apps and shows the pending restart on the app instead of retrying immediately.\n- **Steadier workspaces under load.** Toolchain readiness checks back off while a workspace is overloaded, and Docker containers left behind after the Docker daemon is killed, for example after running out of memory, are recovered or cleaned up.\n- **Longer diagnostic history.** Machine hosts keep hours of system log history, so problems can still be investigated after the fact.\n- **Model catalog update.** The agent SDK moves to version 1.6.1, which removes a number of older models from its catalog. Agent type model chains now skip models that are no longer available. If an agent's own model override names only a removed model, choose another one in the chat's Agent info tab.\n- **Page through work streams in the CLI.** `ficus workstream list` accepts `--limit` and `--cursor` to page through long lists.\n- **Agent turns finish reliably.** An agent's turn no longer fails at the very end when it records that the agent is idle while a new message arrives at the same moment.\n- **Smaller fixes.** `ficus system logs` explains why it can't connect instead of failing silently, the mobile reachability guide is hidden on cloud-managed servers, the Assistant no longer introduces itself as Ficus to other agents, and stopping a Docker command now ends it reliably.\n\nDesktop source: `d2e091d60c071d071df789fc1ea998cec3e5bd93`\n\nBundled Core: `aea404a71a3da05aeba190a85bf2b6dfe58605fa`"
+        "version": "0.5.35",
+        "name": "0.5.35",
+        "url": "https://github.com/ficushq/ficus-desktop-releases/releases/download/v0.5.35/Ficus-0.5.35-darwin-arm64.zip",
+        "sha256": "aac61ddb5d182a131f50aa26fa98af177a7bac93f0a2dc7cc22ad449add0eca4",
+        "size": 266054095,
+        "notes": "## What's new\n\n- **Edit your last message.** In an agent chat, a pencil beside your latest message lets you correct it. Ficus refuses the edit safely if the reply can't be changed, and the pencil is hidden while the agent is dormant.\n- **Send now explains itself.** When you send a message with Send now, the interrupt notice appears before your queued messages, so the order of the conversation is clear.\n- **Bounded delegation in coding flows.** The built-in coding workflows can hand design questions to an architect within a fixed budget, so delegation can't run on without limit.\n- **Gemini 4 models.** Every built-in model tier now includes Gemini 4 as its last option, and Spend uses the current Gemini 4 Carbon and Argon list prices.\n- **Feed shows recent completions compactly.** Recently completed in the Feed shows the latest 10 and expands in place when you want more.\n- **Smaller fixes.** Stale Google Antigravity login entries are removed from AI providers, and a retried message edit returns its original result instead of failing.\n\nDesktop source: `5af63223a65aa0d4305577265730c73add0849c7`\n\nBundled Core: `4564dcf5a3d23e56cf78e0f2656ae64ed9156f52`"
       }
     }
   ]
