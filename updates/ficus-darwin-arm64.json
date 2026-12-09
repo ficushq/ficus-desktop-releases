@@ -1,15 +1,15 @@
 {
-  "currentRelease": "0.5.35",
+  "currentRelease": "0.5.36",
   "releases": [
     {
-      "version": "0.5.35",
+      "version": "0.5.36",
       "updateTo": {
-        "version": "0.5.35",
-        "name": "0.5.35",
-        "url": "https://github.com/ficushq/ficus-desktop-releases/releases/download/v0.5.35/Ficus-0.5.35-darwin-arm64.zip",
-        "sha256": "aac61ddb5d182a131f50aa26fa98af177a7bac93f0a2dc7cc22ad449add0eca4",
-        "size": 266054095,
-        "notes": "## What's new\n\n- **Edit your last message.** In an agent chat, a pencil beside your latest message lets you correct it. Ficus refuses the edit safely if the reply can't be changed, and the pencil is hidden while the agent is dormant.\n- **Send now explains itself.** When you send a message with Send now, the interrupt notice appears before your queued messages, so the order of the conversation is clear.\n- **Bounded delegation in coding flows.** The built-in coding workflows can hand design questions to an architect within a fixed budget, so delegation can't run on without limit.\n- **Gemini 4 models.** Every built-in model tier now includes Gemini 4 as its last option, and Spend uses the current Gemini 4 Carbon and Argon list prices.\n- **Feed shows recent completions compactly.** Recently completed in the Feed shows the latest 10 and expands in place when you want more.\n- **Smaller fixes.** Stale Google Antigravity login entries are removed from AI providers, and a retried message edit returns its original result instead of failing.\n\nDesktop source: `5af63223a65aa0d4305577265730c73add0849c7`\n\nBundled Core: `4564dcf5a3d23e56cf78e0f2656ae64ed9156f52`"
+        "version": "0.5.36",
+        "name": "0.5.36",
+        "url": "https://github.com/ficushq/ficus-desktop-releases/releases/download/v0.5.36/Ficus-0.5.36-darwin-arm64.zip",
+        "sha256": "95d871985a355f851e602139148416cca178c3e576eb8281e8947a42105de526",
+        "size": 265111036,
+        "notes": "## What's new\n\n- **Review and merge without a code host.** Coding work streams can merge locally when your repository isn't connected to a code host. The Changes tab shows what you're reviewing, and Ficus checks the merge before marking the work done. GitHub repositories still deliver through pull requests.\n- **Clearer delivery settings.** Delivery modes are now called **reviewed merge** and **auto-merge**. Existing settings carry over, and the work list tells you when a merge is waiting for review.\n- **Find everything that needs you in the Feed.** Links to pending actions now open in the Feed instead of a separate Action Center page.\n- **Easier first setup and Mac sign-in.** Finish first-admin setup from a setup link and approve a device right afterward. On Macs without Touch ID, you can sign in to local Ficus through your browser. Setup also skips old CLI installs whose folders no longer exist.\n- **Edit your message after Stop.** You can still edit your latest message after stopping a reply, even if the message was held in the queue. Stopping a reply that has already finished no longer leaves it stuck.\n- **Better questions and file viewing.** Multi-select questions can recommend more than one option, and the workspace file viewer can wrap long lines.\n- **More useful Assistant notifications.** When previews are on, push notifications show the task name and update. Task updates also stay with the live reply they belong to.\n- **More reliable workspaces.** Setup retries temporary connection failures, and cleanup no longer gets stuck behind canceled work. When GitHub can't be reached, Ficus keeps the worktree and explains why it couldn't check the merge.\n- **Updated Notion integration.** Workspaces with the Notion integration set up their tools again once after updating, to install the newer Notion CLI.\n- **Git commits use the right author.** Ficus uses the configured Git identity for agent commits and falls back to a Ficus author when none is available.\n- **Smaller fixes.** Live replies no longer stall when a tool call sends no arguments, the web app opens offline from deep links, an app update applies itself until you start interacting, diagrams with a missing piece no longer break, Settings search leaves more room above the keyboard, and usage costs for Gemini 4 Argon through GitHub Copilot reflect the published rates.\n\nDesktop source: `85d50fcb51645c4d13ff2a97369ce4c438ace61f`\n\nBundled Core: `1e394948550d267e47385851fc80f6d541f146b2`"
       }
     }
   ]
