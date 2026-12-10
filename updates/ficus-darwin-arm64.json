@@ -1,15 +1,15 @@
 {
-  "currentRelease": "0.5.36",
+  "currentRelease": "0.5.37",
   "releases": [
     {
-      "version": "0.5.36",
+      "version": "0.5.37",
       "updateTo": {
-        "version": "0.5.36",
-        "name": "0.5.36",
-        "url": "https://github.com/ficushq/ficus-desktop-releases/releases/download/v0.5.36/Ficus-0.5.36-darwin-arm64.zip",
-        "sha256": "95d871985a355f851e602139148416cca178c3e576eb8281e8947a42105de526",
-        "size": 265111036,
-        "notes": "## What's new\n\n- **Review and merge without a code host.** Coding work streams can merge locally when your repository isn't connected to a code host. The Changes tab shows what you're reviewing, and Ficus checks the merge before marking the work done. GitHub repositories still deliver through pull requests.\n- **Clearer delivery settings.** Delivery modes are now called **reviewed merge** and **auto-merge**. Existing settings carry over, and the work list tells you when a merge is waiting for review.\n- **Find everything that needs you in the Feed.** Links to pending actions now open in the Feed instead of a separate Action Center page.\n- **Easier first setup and Mac sign-in.** Finish first-admin setup from a setup link and approve a device right afterward. On Macs without Touch ID, you can sign in to local Ficus through your browser. Setup also skips old CLI installs whose folders no longer exist.\n- **Edit your message after Stop.** You can still edit your latest message after stopping a reply, even if the message was held in the queue. Stopping a reply that has already finished no longer leaves it stuck.\n- **Better questions and file viewing.** Multi-select questions can recommend more than one option, and the workspace file viewer can wrap long lines.\n- **More useful Assistant notifications.** When previews are on, push notifications show the task name and update. Task updates also stay with the live reply they belong to.\n- **More reliable workspaces.** Setup retries temporary connection failures, and cleanup no longer gets stuck behind canceled work. When GitHub can't be reached, Ficus keeps the worktree and explains why it couldn't check the merge.\n- **Updated Notion integration.** Workspaces with the Notion integration set up their tools again once after updating, to install the newer Notion CLI.\n- **Git commits use the right author.** Ficus uses the configured Git identity for agent commits and falls back to a Ficus author when none is available.\n- **Smaller fixes.** Live replies no longer stall when a tool call sends no arguments, the web app opens offline from deep links, an app update applies itself until you start interacting, diagrams with a missing piece no longer break, Settings search leaves more room above the keyboard, and usage costs for Gemini 4 Argon through GitHub Copilot reflect the published rates.\n\nDesktop source: `85d50fcb51645c4d13ff2a97369ce4c438ace61f`\n\nBundled Core: `1e394948550d267e47385851fc80f6d541f146b2`"
+        "version": "0.5.37",
+        "name": "0.5.37",
+        "url": "https://github.com/ficushq/ficus-desktop-releases/releases/download/v0.5.37/Ficus-0.5.37-darwin-arm64.zip",
+        "sha256": "8b44e1d3bc14fbc1b5dcd8a16360be671d99503cb3fdb1ce9f13e6f7ad91275a",
+        "size": 265300870,
+        "notes": "## What's new\n\n- **Streams waiting on a pull request step aside.** A work stream that is only waiting for its pull request now rests without holding an agent or capacity. When new activity arrives, it asks for capacity again, and Ficus finishes the stream on its own once the pull request merges.\n- **Talk to a resting agent at any time.** A message you send to an agent whose stream is resting runs right away as your own turn, and your decisions and approvals on that stream still go through.\n- **See who is working on what.** A new People tab on each squad shows a timeline and a short focus summary for every person, along with when each summary was last updated.\n- **Key facts at a glance.** A work stream now opens with a short line of key facts, and its workflow progress appears above the description.\n- **Clearer merge state.** Ficus says who is still holding a merged stream open and finishes it as soon as they let go. Reopened streams and streams with several pull requests finish on the right delivery.\n- **Smaller fixes.** Agent names are reused once their agents are gone, workflow workers get readable names, the workflow editor's scrollbars no longer flicker, and long conversations compact before they get too large.\n\nDesktop source: `cf0d606fdd28247b421479fa3db8c66001154a57`\n\nBundled Core: `07db73bffa5cf2537b572657a68e62e42361419f`"
       }
     }
   ]
