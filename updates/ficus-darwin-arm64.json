@@ -1,15 +1,15 @@
 {
-  "currentRelease": "0.5.37",
+  "currentRelease": "0.5.38",
   "releases": [
     {
-      "version": "0.5.37",
+      "version": "0.5.38",
       "updateTo": {
-        "version": "0.5.37",
-        "name": "0.5.37",
-        "url": "https://github.com/ficushq/ficus-desktop-releases/releases/download/v0.5.37/Ficus-0.5.37-darwin-arm64.zip",
-        "sha256": "8b44e1d3bc14fbc1b5dcd8a16360be671d99503cb3fdb1ce9f13e6f7ad91275a",
-        "size": 265300870,
-        "notes": "## What's new\n\n- **Streams waiting on a pull request step aside.** A work stream that is only waiting for its pull request now rests without holding an agent or capacity. When new activity arrives, it asks for capacity again, and Ficus finishes the stream on its own once the pull request merges.\n- **Talk to a resting agent at any time.** A message you send to an agent whose stream is resting runs right away as your own turn, and your decisions and approvals on that stream still go through.\n- **See who is working on what.** A new People tab on each squad shows a timeline and a short focus summary for every person, along with when each summary was last updated.\n- **Key facts at a glance.** A work stream now opens with a short line of key facts, and its workflow progress appears above the description.\n- **Clearer merge state.** Ficus says who is still holding a merged stream open and finishes it as soon as they let go. Reopened streams and streams with several pull requests finish on the right delivery.\n- **Smaller fixes.** Agent names are reused once their agents are gone, workflow workers get readable names, the workflow editor's scrollbars no longer flicker, and long conversations compact before they get too large.\n\nDesktop source: `cf0d606fdd28247b421479fa3db8c66001154a57`\n\nBundled Core: `07db73bffa5cf2537b572657a68e62e42361419f`"
+        "version": "0.5.38",
+        "name": "0.5.38",
+        "url": "https://github.com/ficushq/ficus-desktop-releases/releases/download/v0.5.38/Ficus-0.5.38-darwin-arm64.zip",
+        "sha256": "1b71b3cc13399248619726df1a23e09d7a1473764a5d6039847ba5371bdbdfd9",
+        "size": 265373965,
+        "notes": "## What's new\n\n- **Decision briefs are easier to scan.** Workflow reviews now use **What, Why, Risks, Limits, and Changes**. The previous field names are still available as aliases, so older mobile installs can keep reading the briefs.\n- **Ask the Assistant about a review.** A review can have its own conversation, so you can ask about the brief, evidence, or files without starting a separate task.\n- **Clearer instructions when requesting changes.** When work is returned for another review, Ficus explains when to describe what changed and when to leave that field blank.\n- **Follow Assistant work more easily.** A reply shows which tasks the Assistant worked on, and each task carries the update written for it. The Assistant can also pass your message to an agent whose work stream is resting.\n- **Safer pull request delivery.** Automated merges check that the head is still the one that was reviewed. Worktree cleanup is quieter when it can retry on its own and clearer when someone needs to act.\n- **Smaller fixes.** Claude Code sessions resume more reliably after going idle, context cleanup stops repeating work it can't finish, and review diffs no longer include Git warnings.\n\nDesktop source: `2d5d58c22d031950015cc590ad2151525564edb8`\n\nBundled Core: `c9276920ad24cf18d71cfa24cb62144fefc99b4f`"
       }
     }
   ]
