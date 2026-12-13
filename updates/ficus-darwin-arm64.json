@@ -1,15 +1,15 @@
 {
-  "currentRelease": "0.5.38",
+  "currentRelease": "0.5.39",
   "releases": [
     {
-      "version": "0.5.38",
+      "version": "0.5.39",
       "updateTo": {
-        "version": "0.5.38",
-        "name": "0.5.38",
-        "url": "https://github.com/ficushq/ficus-desktop-releases/releases/download/v0.5.38/Ficus-0.5.38-darwin-arm64.zip",
-        "sha256": "1b71b3cc13399248619726df1a23e09d7a1473764a5d6039847ba5371bdbdfd9",
-        "size": 265373965,
-        "notes": "## What's new\n\n- **Decision briefs are easier to scan.** Workflow reviews now use **What, Why, Risks, Limits, and Changes**. The previous field names are still available as aliases, so older mobile installs can keep reading the briefs.\n- **Ask the Assistant about a review.** A review can have its own conversation, so you can ask about the brief, evidence, or files without starting a separate task.\n- **Clearer instructions when requesting changes.** When work is returned for another review, Ficus explains when to describe what changed and when to leave that field blank.\n- **Follow Assistant work more easily.** A reply shows which tasks the Assistant worked on, and each task carries the update written for it. The Assistant can also pass your message to an agent whose work stream is resting.\n- **Safer pull request delivery.** Automated merges check that the head is still the one that was reviewed. Worktree cleanup is quieter when it can retry on its own and clearer when someone needs to act.\n- **Smaller fixes.** Claude Code sessions resume more reliably after going idle, context cleanup stops repeating work it can't finish, and review diffs no longer include Git warnings.\n\nDesktop source: `2d5d58c22d031950015cc590ad2151525564edb8`\n\nBundled Core: `c9276920ad24cf18d71cfa24cb62144fefc99b4f`"
+        "version": "0.5.39",
+        "name": "0.5.39",
+        "url": "https://github.com/ficushq/ficus-desktop-releases/releases/download/v0.5.39/Ficus-0.5.39-darwin-arm64.zip",
+        "sha256": "32b591082c33098dfb02987e30e15c97343e3785b7c8bcfebf0bed740d5d6094",
+        "size": 265716272,
+        "notes": "## What's new\n\n- **See who's working on each step.** Work streams show the people and agents on the current workflow steps, including parallel steps. The stream owner stays separate, so you can see who owns the work and who is doing it now.\n- **See what work is waiting for.** A paused step shows its wait instead of pointing to an unrelated agent. When a dependency's pull request merges, Ficus can bring the right delivery step back to finish the work.\n- **Review and retry with the right context.** Ficus keeps approval notes when completion is retried and routes answers and retries back to the step that requested them.\n- **A consistent order on Ficus Paper.** Work streams on Paper Home now follow the same order as the mobile Feed, with in-progress work ahead of waiting and queued work.\n- **Clearer iOS widget status.** Core provides the current workflow steps and waits to compatible widgets. The widget display ships with a separate iOS build.\n- **Smaller fixes.** Completion notices no longer repeat for the same recipient, and launch and recovery return work to the right step without replaying older requests.\n\nDesktop source: `34c8dd6336926e07e4d9c5491b1c80b205706d5a`\n\nBundled Core: `fdc74b6f0cf69d97ca37b308d515f8fae41139ba`"
       }
     }
   ]
