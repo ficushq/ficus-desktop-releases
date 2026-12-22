@@ -1,15 +1,15 @@
 {
-  "currentRelease": "0.5.39",
+  "currentRelease": "0.5.40",
   "releases": [
     {
-      "version": "0.5.39",
+      "version": "0.5.40",
       "updateTo": {
-        "version": "0.5.39",
-        "name": "0.5.39",
-        "url": "https://github.com/ficushq/ficus-desktop-releases/releases/download/v0.5.39/Ficus-0.5.39-darwin-arm64.zip",
-        "sha256": "32b591082c33098dfb02987e30e15c97343e3785b7c8bcfebf0bed740d5d6094",
-        "size": 265716272,
-        "notes": "## What's new\n\n- **See who's working on each step.** Work streams show the people and agents on the current workflow steps, including parallel steps. The stream owner stays separate, so you can see who owns the work and who is doing it now.\n- **See what work is waiting for.** A paused step shows its wait instead of pointing to an unrelated agent. When a dependency's pull request merges, Ficus can bring the right delivery step back to finish the work.\n- **Review and retry with the right context.** Ficus keeps approval notes when completion is retried and routes answers and retries back to the step that requested them.\n- **A consistent order on Ficus Paper.** Work streams on Paper Home now follow the same order as the mobile Feed, with in-progress work ahead of waiting and queued work.\n- **Clearer iOS widget status.** Core provides the current workflow steps and waits to compatible widgets. The widget display ships with a separate iOS build.\n- **Smaller fixes.** Completion notices no longer repeat for the same recipient, and launch and recovery return work to the right step without replaying older requests.\n\nDesktop source: `34c8dd6336926e07e4d9c5491b1c80b205706d5a`\n\nBundled Core: `fdc74b6f0cf69d97ca37b308d515f8fae41139ba`"
+        "version": "0.5.40",
+        "name": "0.5.40",
+        "url": "https://github.com/ficushq/ficus-desktop-releases/releases/download/v0.5.40/Ficus-0.5.40-darwin-arm64.zip",
+        "sha256": "ae2d9f6128b66ea251acad57f7eabd3e2f51b18b99b49ca564970f61f1c6a31d",
+        "size": 268975318,
+        "notes": "## What's new\n\n- **Newer models by default.** Ficus now runs on Pi 1.11.0. The default model tiers use Claude Opus 5.6 and Sonnet 5.6, and add GPT-6.3 Astra and GLM-5.4. Tiers you have customized keep your chains.\n- **Send photos from anywhere.** HEIC and other image formats are converted and compressed before upload, image metadata is never sent as is, and oversized attachments tell you the size limit.\n- **Reopen saved Assistant conversations.** Find a saved conversation from command search and pick up where you left off.\n- **Notifications that clear themselves.** When you handle a review, question or blocked item on another device, its phone notification goes away.\n- **See pending CI in the Feed.** Work streams show checks still running on their pull request, and a delivery held by a dependency says it is waiting on it.\n- **Steadier sign-in.** Approving a device pairing keeps you signed in, and Ficus shows a clear connection error instead of hanging when sign-in status can't be reached.\n- **Pull private container images.** Squads connected to GitHub can pull approved images from GitHub Container Registry once an admin enables it.\n- **Smaller fixes.** Diagrams render with Mermaid 13, push previews are trimmed cleanly, workspaces are set up and removed faster and more reliably, and many dependencies are updated.\n\nDesktop source: `4d802cb501d32599948cc489c266bfb5aef91060`\n\nBundled Core: `bb5af9049129e197af2240d363a3fc5565d7851c`"
       }
     }
   ]
